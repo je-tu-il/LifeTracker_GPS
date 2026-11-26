@@ -6,16 +6,17 @@
   <meta name="description" content="LifeTracker GPS — Journal de Vie Géolocalisé & Heatmap — Application interactive et démonstration en ligne.">
     <link rel="stylesheet" href="fonts/fonts.css">
     <style>
-        :root { --bg-primary: #090e18; --bg-card: #111828; --border: #1f2a40; --accent: #0284c7; --text-main: #f8fafc; --text-muted: #94a3b8; }
+        :root { --bg-primary: #efeadd; --bg-card: #fffaf0; --border: #a49d8e; --accent: #315e79; --text-main: #212723; --text-muted: #514e45; }
         * { box-sizing: border-box; margin: 0; padding: 0; }
         body { font-family: 'Plus Jakarta Sans', sans-serif; background: var(--bg-primary); color: var(--text-main); padding: 24px; }
         header { border-bottom: 1px solid var(--border); padding-bottom: 16px; margin-bottom: 24px; }
         h1 { font-size: 20px; font-weight: 800; }
         .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
-        .card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px; padding: 20px; }
+        .card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 5px; padding: 20px; }
         .place-row { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.06); font-size: 14px; }
-        .progress-bar { width: 100px; height: 8px; background: #1e293b; border-radius: 4px; overflow: hidden; margin-left: 12px; }
-        .progress-fill { height: 100%; background: #38bdf8; }
+        .progress-bar { width: 100px; height: 8px; background: #d7d1c1; border-radius: 4px; overflow: hidden; margin-left: 12px; }
+        .progress-fill { height: 100%; background: #315e79; }
+    h1, h2 { font-family: Georgia, serif; }
     </style>
 </head>
 <body>
@@ -45,7 +46,7 @@
                 <div class="place-row">
                     <div>
                         <strong>${p.name}</strong> (${p.category})<br>
-                        <span style="font-size: 11px; color: #94a3b8;">${p.visits_count} visites enregistrées</span>
+                        <span style="font-size: 11px; color: #514e45;">${p.visits_count} visites enregistrées</span>
                     </div>
                     <div style="display: flex; align-items: center;">
                         <span style="font-weight: 800; font-family: 'JetBrains Mono', monospace;">${p.time_spent_pct}%</span>
@@ -60,7 +61,7 @@
                     <div>
                         <strong>${b.name}</strong> • ${b.country}
                     </div>
-                    <span style="font-size: 12px; background: rgba(56, 189, 248, 0.15); color: #38bdf8; padding: 3px 8px; border-radius: 4px;">
+                    <span style="font-size: 12px; background: #dce5e7; color: #315e79; padding: 3px 8px; border-radius: 4px;">
                         ${b.priority}
                     </span>
                 </div>
